@@ -1,6 +1,6 @@
 # Paper List
 Paper|Topic|Time|share
-:-:|:-:|:-:
+:-:|:-:|:-:|:-:
 Sequence to Sequence Learning with Neural Networks|Seq2seq|this week|Jack
 NMT|Seq2seq|this week|Jack
 Attention is all you need |attention|this week|Jack
