@@ -12,3 +12,5 @@ GEOMF reference|Spatial|next week|Jack
 **Coarse-to-Fine Question Answering for Long Documents**|KBQA|this week|Ada
 **Neural Relation Extraction with Multi-lingual Attention**|RE|this week|Ada
 Multimodal Word Distributions|Word Embedding|this week|Ada
+Jointly Extracting Relations with Class Ties via Effective Deep Ranking|RE|this week|Ada
+Relation Classification via Convolutional Deep Neural Network|RE|this week|Ada
