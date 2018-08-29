@@ -14,3 +14,4 @@ GEOMF reference|Spatial|next week|Jack
 Multimodal Word Distributions|Word Embedding|this week|Ada
 Jointly Extracting Relations with Class Ties via Effective Deep Ranking|RE|this week|Ada
 Relation Classification via Convolutional Deep Neural Network|RE|this week|Ada
+Joint Extraction of Entities and Relations Based on a Novel Tagging Scheme|Joint Extraction|this week|Ada
