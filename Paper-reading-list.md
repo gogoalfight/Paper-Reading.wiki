@@ -6,12 +6,12 @@ NMT|Seq2seq|this week|Jack
 Attention is all you need|attention|this week|Jack
 GeoMF: Joint Geographical Modeling and Matrix Factorization for Point-of-Interest Recommendation|Spatial|this week|Jack
 GEOMF reference|Spatial|next week|Jack
-**Generating Natural Answers by Incorporating Copying and Retrieving Mechanisms in Sequence-to-Sequence Learning**|KBQA|this week|Ada
-**An End-to-End Model for Question Answering over Knowledge Base with Cross-Attention Combining Global Knowledge**|KBQA|this week|Ada
-**A FOFE-based Local Detection Approach for Named Entity Recognition and Mention Detection**|NER|this week|Ada
-**Coarse-to-Fine Question Answering for Long Documents**|KBQA|this week|Ada
-**Neural Relation Extraction with Multi-lingual Attention**|RE|this week|Ada
-Multimodal Word Distributions|Word Embedding|next week|Ada
-Jointly Extracting Relations with Class Ties via Effective Deep Ranking|RE|next week|Ada
-Relation Classification via Convolutional Deep Neural Network|RE|next week|Ada
-Joint Extraction of Entities and Relations Based on a Novel Tagging Scheme|Joint Extraction|this week|Ada
+**Generating Natural Answers by Incorporating Copying and Retrieving Mechanisms in Sequence-to-Sequence Learning**|KBQA|2018-09-01|Ada
+**An End-to-End Model for Question Answering over Knowledge Base with Cross-Attention Combining Global Knowledge**|KBQA|2018-09-01|Ada
+**A FOFE-based Local Detection Approach for Named Entity Recognition and Mention Detection**|NER|2018-09-01|Ada
+**Coarse-to-Fine Question Answering for Long Documents**|KBQA|2018-09-01|Ada
+**Neural Relation Extraction with Multi-lingual Attention**|RE|2018-09-01|Ada
+Multimodal Word Distributions|Word Embedding|2018-09-08|Ada
+Jointly Extracting Relations with Class Ties via Effective Deep Ranking|RE|2018-09-08|Ada
+Relation Classification via Convolutional Deep Neural Network|RE|2018-09-08|Ada
+Joint Extraction of Entities and Relations Based on a Novel Tagging Scheme|Joint Extraction|2018-09-01|Ada
