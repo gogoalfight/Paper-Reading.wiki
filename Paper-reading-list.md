@@ -11,3 +11,4 @@ GEOMF reference|Spatial|next week|Jack
 **A FOFE-based Local Detection Approach for Named Entity Recognition and Mention Detection**|NER|this week|Ada
 **Coarse-to-Fine Question Answering for Long Documents**|KBQA|this week|Ada
 **Neural Relation Extraction with Multi-lingual Attention**|RE|this week|Ada
+Multimodal Word Distributions|Word Embedding|this week|Ada
