@@ -8,7 +8,7 @@ GeoMF: Joint Geographical Modeling and Matrix Factorization for Point-of-Interes
 GEOMF reference|Spatial|next week|Jack
 **[Generating Natural Answers by Incorporating Copying and Retrieving Mechanisms in Sequence-to-Sequence Learning](http://www.nlpr.ia.ac.cn/cip/shizhuhe/articles/acl2017-coreqa.pdf)**|KBQA|2018-09-01|Ada
 **[An End-to-End Model for Question Answering over Knowledge Base with Cross-Attention Combining Global Knowledge](http://www.nlpr.ia.ac.cn/cip/~liukang/liukangPageFile/ACL2017-Hao.pdf)**|KBQA|2018-09-01|Ada
-**A FOFE-based Local Detection Approach for Named Entity Recognition and Mention Detection(https://arxiv.org/pdf/1611.00801.pdf)**|NER|2018-09-01|Ada
+**[A FOFE-based Local Detection Approach for Named Entity Recognition and Mention Detection](https://arxiv.org/pdf/1611.00801.pdf)**|NER|2018-09-01|Ada
 **[Coarse-to-Fine Question Answering for Long Documents](https://homes.cs.washington.edu/~eunsol/papers/acl17eunsol.pdf)**|KBQA|2018-09-01|Ada
 **[Neural Relation Extraction with Multi-lingual Attention](http://nlp.csai.tsinghua.edu.cn/~lyk/publications/acl2017_mnre.pdf)**|RE|2018-09-01|Ada
 [Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)|attention|2018-09-01|Ada
