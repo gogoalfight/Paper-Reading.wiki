@@ -7,12 +7,12 @@ Attention is all you need|attention|this week|Jack
 GeoMF: Joint Geographical Modeling and Matrix Factorization for Point-of-Interest Recommendation|Spatial|this week|Jack
 GEOMF reference|Spatial|next week|Jack
 **[Generating Natural Answers by Incorporating Copying and Retrieving Mechanisms in Sequence-to-Sequence Learning](http://www.nlpr.ia.ac.cn/cip/shizhuhe/articles/acl2017-coreqa.pdf)**|KBQA|2018-09-01|Ada
-**An End-to-End Model for Question Answering over Knowledge Base with Cross-Attention Combining Global Knowledge**|KBQA|2018-09-01|Ada
-**A FOFE-based Local Detection Approach for Named Entity Recognition and Mention Detection**|NER|2018-09-01|Ada
-**Coarse-to-Fine Question Answering for Long Documents**|KBQA|2018-09-01|Ada
-**Neural Relation Extraction with Multi-lingual Attention**|RE|2018-09-01|Ada
-Attention Is All You Need|attention|2018-09-01|Ada
-Joint Extraction of Entities and Relations Based on a Novel Tagging Scheme|Joint Extraction|2018-09-01|Ada
-Multimodal Word Distributions|Word Embedding|2018-09-08|Ada
-Jointly Extracting Relations with Class Ties via Effective Deep Ranking|RE|2018-09-08|Ada
-Relation Classification via Convolutional Deep Neural Network|RE|2018-09-08|Ada
+**[An End-to-End Model for Question Answering over Knowledge Base with Cross-Attention Combining Global Knowledge](http://www.nlpr.ia.ac.cn/cip/~liukang/liukangPageFile/ACL2017-Hao.pdf)**|KBQA|2018-09-01|Ada
+**A FOFE-based Local Detection Approach for Named Entity Recognition and Mention Detection(https://arxiv.org/pdf/1611.00801.pdf)**|NER|2018-09-01|Ada
+**[Coarse-to-Fine Question Answering for Long Documents](https://homes.cs.washington.edu/~eunsol/papers/acl17eunsol.pdf)**|KBQA|2018-09-01|Ada
+**[Neural Relation Extraction with Multi-lingual Attention](http://nlp.csai.tsinghua.edu.cn/~lyk/publications/acl2017_mnre.pdf)**|RE|2018-09-01|Ada
+[Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)|attention|2018-09-01|Ada
+[Joint Extraction of Entities and Relations Based on a Novel Tagging Scheme](https://arxiv.org/pdf/1706.05075.pdf)|Joint Extraction|2018-09-01|Ada
+[Multimodal Word Distributions|Word Embedding](https://arxiv.org/pdf/1704.08424.pdf)|2018-09-08|Ada
+[Jointly Extracting Relations with Class Ties via Effective Deep Ranking](https://arxiv.org/pdf/1612.07602.pdf)|RE|2018-09-08|Ada
+[Relation Classification via Convolutional Deep Neural Network](http://www.aclweb.org/anthology/C14-1220)|RE|2018-09-08|Ada
