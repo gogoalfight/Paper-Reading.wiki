@@ -13,6 +13,6 @@ GEOMF reference|Spatial|next week|Jack
 **[Neural Relation Extraction with Multi-lingual Attention](http://nlp.csai.tsinghua.edu.cn/~lyk/publications/acl2017_mnre.pdf)**|RE|2018-09-01|Ada
 [Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)|attention|2018-09-01|Ada
 [Joint Extraction of Entities and Relations Based on a Novel Tagging Scheme](https://arxiv.org/pdf/1706.05075.pdf)|Joint Extraction|2018-09-01|Ada
-[Multimodal Word Distributions|Word Embedding](https://arxiv.org/pdf/1704.08424.pdf)|2018-09-08|Ada
+[Multimodal Word Distributions](https://arxiv.org/pdf/1704.08424.pdf)|Word Embedding|2018-09-08|Ada
 [Jointly Extracting Relations with Class Ties via Effective Deep Ranking](https://arxiv.org/pdf/1612.07602.pdf)|RE|2018-09-08|Ada
 [Relation Classification via Convolutional Deep Neural Network](http://www.aclweb.org/anthology/C14-1220)|RE|2018-09-08|Ada
