@@ -11,7 +11,8 @@ GEOMF reference|Spatial|next week|Jack
 **A FOFE-based Local Detection Approach for Named Entity Recognition and Mention Detection**|NER|2018-09-01|Ada
 **Coarse-to-Fine Question Answering for Long Documents**|KBQA|2018-09-01|Ada
 **Neural Relation Extraction with Multi-lingual Attention**|RE|2018-09-01|Ada
+Attention is all you need|attention|2018-09-01|Ada
+Joint Extraction of Entities and Relations Based on a Novel Tagging Scheme|Joint Extraction|2018-09-01|Ada
 Multimodal Word Distributions|Word Embedding|2018-09-08|Ada
 Jointly Extracting Relations with Class Ties via Effective Deep Ranking|RE|2018-09-08|Ada
 Relation Classification via Convolutional Deep Neural Network|RE|2018-09-08|Ada
-Joint Extraction of Entities and Relations Based on a Novel Tagging Scheme|Joint Extraction|2018-09-01|Ada
