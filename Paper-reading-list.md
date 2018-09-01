@@ -1,7 +1,7 @@
 # Paper List
 Paper|Topic|Time|share
 :-:|:-:|:-:|:-:
-Sequence to Sequence Learning with Neural Networks|Seq2seq|this week|Jack
+[Sequence to Sequence Learning with Neural Networks](https://papers.nips.cc/paper/5346-sequence-to-sequence-learning-with-neural-networks.pdf)|Seq2seq|this week|Jack
 NMT|Seq2seq|this week|Jack
 Attention is all you need|attention|this week|Jack
 GeoMF: Joint Geographical Modeling and Matrix Factorization for Point-of-Interest Recommendation|Spatial|this week|Jack
