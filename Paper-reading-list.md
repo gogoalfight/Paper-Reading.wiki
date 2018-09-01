@@ -4,7 +4,7 @@ Paper|Topic|Time|share
 [Sequence to Sequence Learning with Neural Networks](https://papers.nips.cc/paper/5346-sequence-to-sequence-learning-with-neural-networks.pdf)|Seq2seq|this week|Jack
 [NMT](https://github.com/tensorflow/nmt)|Seq2seq|this week|Jack
 Attention is all you need|attention|this week|Jack
-GeoMF: Joint Geographical Modeling and Matrix Factorization for Point-of-Interest Recommendation|Spatial|this week|Jack
+[GeoMF: Joint Geographical Modeling and Matrix Factorization for Point-of-Interest Recommendation](http://dnslab.jnu.ac.kr/classes/old_courses/2015s_das/[KDD_2014]%20GeoMF-%20Joint%20Geographical%20Modeling%20and%20Matrix%20Factorization%20for%20Point-of-Interest%20Recommendation.pdf)|Spatial|this week|Jack
 GEOMF reference|Spatial|next week|Jack
 **[Generating Natural Answers by Incorporating Copying and Retrieving Mechanisms in Sequence-to-Sequence Learning](http://www.nlpr.ia.ac.cn/cip/shizhuhe/articles/acl2017-coreqa.pdf)**|KBQA|2018-09-01|Ada
 **[An End-to-End Model for Question Answering over Knowledge Base with Cross-Attention Combining Global Knowledge](http://www.nlpr.ia.ac.cn/cip/~liukang/liukangPageFile/ACL2017-Hao.pdf)**|KBQA|2018-09-01|Ada
